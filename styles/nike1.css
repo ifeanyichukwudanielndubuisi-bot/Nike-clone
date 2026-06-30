@@ -1,0 +1,340 @@
+/* top nav */
+/* .nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F5F5F5;
+    padding: 0 45px;
+    height: 44px;
+    width: 100%;
+    color: black;
+    font-weight: 500;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    gap: 31px;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.element1 {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.element1 a {
+    font-family: helvetica neue, Arial, Helvetica, sans-serif;
+    color: black;
+    text-decoration: none; */
+/* to remove underline from links */
+/* } */
+
+
+.navbar {
+    height: 80px;
+    width: 100%;
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0px 2px 30px rgb(194, 181, 181);
+    position: sticky;
+    top: 0;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: Helvetica, sans-serif;
+}
+
+.search1 {
+    border-radius: 15px;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+}
+
+.bi-heart {
+    font-size: 20px;
+}
+
+.bi-bag {
+    font-size: 20px;
+}
+
+.hero-image{
+    background-image: url(../image/image.png);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 100%;
+    position: relative;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 40px;
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}
+
+/* @media (max-width: 768px){
+
+        body{
+        overflow-x: hidden;
+    }
+
+    .ham{
+        display: block;
+        width: 28px;
+        height: 28px;
+    }
+
+    .nav2{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 16px;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        background-color: white;
+    }
+
+    .logo2{
+        width: 50px;
+    }
+    .navlinks{
+        display: none;
+    }
+
+    .search1{
+        display: none;
+    }
+
+    .icons{
+        display: none;
+    }
+} */
+
+
+
+/* =========================
+   MOBILE RESPONSIVE ONLY
+   ========================= */
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .nav2 {
+        padding: 12px 16px;
+    }
+
+    .navlinks,
+    .search1,
+    .icons {
+        display: none;
+    }
+
+    .ham {
+        display: block;
+        width: 28px;
+        height: 28px;
+        cursor: pointer;
+        background-color: pink;
+    }
+
+    /* HERO SECTION */
+    .sec1,
+    .slide {
+        height: 70vh;
+    }
+
+    .slider-text1,
+    .slider-text2,
+    .slider-text3 {
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+        left: 0;
+        bottom: 40px;
+        transform: none;
+        text-align: center;
+    }
+
+    .slider-text1 h1,
+    .slider-text2 h1,
+    .slider-text3 h1 {
+        font-size: 40px;
+    }
+
+    .slider-text1 p,
+    .slider-text2 p,
+    .slider-text3 p {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .slider-text1 button,
+    .slider-text2 button,
+    .slider-text3 button {
+        position: static;
+        transform: none;
+        margin-top: 15px;
+    }
+
+    /* SECTION 2 */
+    .sec2 {
+        flex-direction: column;
+    }
+
+    .image1,
+    .image2 {
+        width: 100%;
+        height: 70vh;
+    }
+
+    .imgtxt1,
+    .imgtxt2 {
+        padding: 20px;
+    }
+
+    .imgtxt1 .pp,
+    .imgtxt2 .ball {
+        font-size: 22px;
+    }
+
+    /* SECTION 5 */
+    .sec5 {
+        height: auto;
+        padding: 30px 15px;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .top5 {
+        position: static;
+        gap: 10px;
+        justify-content: space-between;
+        font-size: 20px;
+        flex-wrap: wrap;
+    }
+
+    .abc {
+        position: static;
+        /* flex-direction: column; */
+        display: flex;
+        margin-top: 20px;
+    }
+
+    .a,
+    .b,
+    .c,
+    .d {
+        width: 100%;
+        height: 60vh;
+    }
+
+    /* COLLECTION */
+    .collection {
+        width: 100%;
+        margin: 50px 0;
+        padding: 0 15px;
+        box-sizing: border-box;
+
+        /* changed from 8 columns */
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 25px 10px;
+    }
+
+    .collectitem img {
+        width: 60px;
+    }
+
+    /* LINKS */
+    .links {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .links a {
+        font-size: 16px;
+    }
+
+    /* FEATURED / SHOES / CLOTHING / KIDS */
+    .fsck {
+        grid-template-columns: 1fr;
+        margin: 50px 15px;
+        gap: 30px;
+    }
+
+    .nike {
+        font-size: 20px;
+    }
+
+    .nike .ss p {
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        margin: 20px;
+        padding-bottom: 150px;
+    }
+
+    .oo,
+    .ou,
+    .out,
+    .outt {
+        margin-top: 0;
+    }
+
+    footer button {
+        position: static;
+    }
+
+    .foot {
+        position: static;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        width: 100%;
+    }
+
+    hr {
+        width: 90%;
+        margin: 40px auto;
+    }
+}
