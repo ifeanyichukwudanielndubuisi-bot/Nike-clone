@@ -407,7 +407,7 @@
 
             </div>
 
-            <div>
+            <div class="nav-actions">
                 <label for="search">
                     <input type="text" id="search" placeholder="Search" class="search1">
                 </label>
@@ -417,12 +417,84 @@
                     <a href=""><img src="image/icons8-shopping-bag-48.png" alt="" width="30px" height="30"></a>
                 </div>
 
+                <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+
                 <div class="mobilemenu">
-                    <img src="image/icons8-person-64.png" alt="close" class="close">
-                    <img src="image/icons8-shopping-bag-48.png" alt="search" class="searchicon">
-                    <img src="image/icons8-hamburger-50.png" alt="menu" class="ham">
+                    <a href="" class="mobile-icon searchicon" aria-label="Search"></a>
+                    <a href=""><img src="image/icons8-person-64.png" alt="Account" class="close"></a>
+                    <a href=""><img src="image/icons8-shopping-bag-48.png" alt="Bag" class="bagicon"></a>
+                    <label for="menu-toggle" class="hamburger-btn" aria-label="Open navigation">
+                        <img src="image/icons8-hamburger-50.png" alt="" class="ham">
+                    </label>
                 </div>
+
+                <label for="menu-toggle" class="menu-backdrop" aria-hidden="true"></label>
+
+                <aside class="mobile-drawer" aria-label="Mobile navigation">
+                    <label for="menu-toggle" class="drawer-close" aria-label="Close navigation">X</label>
+
+                    <div class="drawer-links">
+                        <details open>
+                            <summary>New & Featured</summary>
+                            <a href="">New Arrivals</a>
+                            <a href="">Best Sellers</a>
+                            <a href="">Latest Drops</a>
+                            <a href="">SNKRS Launch Calendar</a>
+                        </details>
+
+                        <details>
+                            <summary>Men</summary>
+                            <a href="">Shoes</a>
+                            <a href="">Clothing</a>
+                            <a href="">Accessories</a>
+                            <a href="">Shop All Sale</a>
+                        </details>
+
+                        <details>
+                            <summary>Women</summary>
+                            <a href="">Shoes</a>
+                            <a href="">Clothing</a>
+                            <a href="">Accessories</a>
+                            <a href="">Shop By Color</a>
+                        </details>
+
+                        <details>
+                            <summary>Kids</summary>
+                            <a href="">Big Kids</a>
+                            <a href="">Little Kids</a>
+                            <a href="">Baby & Toddler</a>
+                            <a href="">Accessories</a>
+                        </details>
+
+                        <details>
+                            <summary>Jordan</summary>
+                            <a href="">New Arrivals</a>
+                            <a href="">Men</a>
+                            <a href="">Women</a>
+                            <a href="">Kids</a>
+                        </details>
+
+                        <details>
+                            <summary>Sport</summary>
+                            <a href="">Basketball</a>
+                            <a href="">Soccer</a>
+                            <a href="">Running</a>
+                            <a href="">Training & Gym</a>
+                        </details>
+
+                        <a href="" class="drawer-main-link">NikeSKIMS</a>
+                    </div>
+
+                    <div class="drawer-member">
+                        <p>Become a Nike Member for the best products, inspiration and stories in sport.</p>
+                        <div>
+                            <a href="" class="join-btn">Join Us</a>
+                            <a href="" class="signin-btn">Sign In</a>
+                        </div>
+                    </div>
+                </aside>
             </div>
+        </div>
     </nav>
 
     <!-- hero section and slide show -->
